@@ -3,9 +3,10 @@
 ### Software Engineer | Full-Stack Development & System Architecture
 
 <p align="center">   
-<img src="[https://user-images.githubusercontent.com/85369490/154224043-b72031a3-55e4-44fd-8250-9b8456f02e3d.gif](https://user-images.githubusercontent.com/85369490/154224043-b72031a3-55e4-44fd-8250-9b8456f02e3d.gif)" alt="Coding gif" width="250"> \</p>
+<img src="[https://user-images.githubusercontent.com/85369490/154224043-b72031a3-55e4-44fd-8250-9b8456f02e3d.gif](https://user-images.githubusercontent.com/85369490/154224043-b72031a3-55e4-44fd-8250-9b8456f02e3d.gif)" alt="Coding gif" width="250"> 
+</p>
 
-<p align="center">   \<b>Turning coffee into code, bugs into features, and chaos into architecture.\</b> \</p>
+<p align="center">   <b>Turning coffee into code, bugs into features, and chaos into architecture.</b> </p>
 
 ---
 
